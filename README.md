@@ -2,7 +2,9 @@
 
 <div align="center">
 
-ㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=af2b46&label=SELF-PRESENTATION) <img width="20" alt="heart" src="https://github.com/user-attachments/assets/f282b6ce-7f4b-43ab-8a14-8ff4b6803889" />
+ㅤ![](https://komarev.com/ghpvc/?username=gamblersi&color=FF93B3&label=SELF-PRESENTATION) 
 
 
-<img width="736" height="622" alt="30023" src="https://github.com/user-attachments/assets/92da92f6-fb06-46c3-91a8-dd68069647d1" />
+<img width="380" alt="sp7" src="https://github.com/user-attachments/assets/64dc76b1-c091-460c-8bda-8706a8bdf8ed" />
+
+[atabook](https://jackpot.atabook.org/) ㅤ[fluffle.cc](https://fluffle.cc/chance)
